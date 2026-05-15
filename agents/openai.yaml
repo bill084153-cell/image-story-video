@@ -1,0 +1,6 @@
+interface:
+  display_name: "Image Story Video"
+  short_description: "Create narrated videos from story text"
+  default_prompt: "Use $image-story-video to turn this title and source text into a narrated static-image MP4."
+policy:
+  allow_implicit_invocation: true
